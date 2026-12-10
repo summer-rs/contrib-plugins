@@ -20,6 +20,7 @@ on:
           - summer-pubsub
           - summer-sa-token
           - summer-opendal
+          - summer-mongo
           - spring-utoipa
       dry_run:
         description: "If true, only run cargo publish --dry-run"

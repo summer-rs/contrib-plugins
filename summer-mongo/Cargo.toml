@@ -1,0 +1,25 @@
+[package]
+name = "summer-mongo"
+description = "MongoDB plugin for summer-rs"
+version = "0.7.0"
+categories = ["database"]
+keywords = ["mongodb", "database", "summer"]
+homepage = "https://summer-rs.github.io/"
+edition = "2021"
+license = "MIT"
+authors = ["LinkeTh"]
+repository = "https://github.com/summer-rs/contrib-plugins"
+
+[dependencies]
+summer = "0.7"
+mongodb = "3"
+serde = { version = "1", features = ["derive"] }
+schemars = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+testcontainers-modules = { version = "0.15", features = ["mongo"] }
+
+[features]
+# Emits driver command/connection events through summer's tracing setup (mongodb's API is marked unstable).
+tracing = ["mongodb/tracing-unstable"]

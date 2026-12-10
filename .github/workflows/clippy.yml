@@ -26,6 +26,7 @@ jobs:
           - summer-pubsub
           - summer-sa-token
           - summer-opendal
+          - summer-mongo
           - spring-utoipa
 
     steps:
